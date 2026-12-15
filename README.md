@@ -41,4 +41,4 @@ Tầng nhận diện đạt 94,12% accuracy và recall riêng lớp cà chua đ�
 | --- | --- | --- |
 | ![Chín](assets/ripe.png) | ![Chưa chín](assets/unripe.png) | ![Quả khác](assets/other.png) |
 
-Bản dựng lại chưa có dữ liệu hay trọng số gốc. Hai bài kiểm thử dùng ảnh tổng hợp để kiểm tra logic. Khi huấn luyện, chương trình in precision, recall, F1, accuracy và thời gian tiền xử lý cộng suy luận trung bình, loại trừ đọc ảnh từ đĩa.
+
