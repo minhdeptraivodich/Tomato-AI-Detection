@@ -7,7 +7,7 @@ Dự án có sẵn **2.818 ảnh** và **[mô hình đã huấn luyện](models/
 Mở PowerShell trong thư mục muốn lưu dự án. Các lệnh dưới đây dùng Python 3.13 và Git.
 
 ```powershell
-git clone undefined tomato_ai
+git clone https://github.com/minhdeptraivodich/Tomato-AI-Detection.git tomato_ai
 cd tomato_ai
 ```
 
@@ -60,14 +60,6 @@ Nếu bỏ `--model` khi huấn luyện, chương trình sẽ ghi đè `models/t
 Bản dựng lại từ báo cáo Thị giác máy tính của Nguyễn Phương Minh và Huỳnh Ngọc Tường Vân.
 
 Nguồn dữ liệu được dẫn trong báo cáo gồm [Ripe and Unripe Tomatoes](https://www.kaggle.com/datasets/sumn2u/riped-and-unriped-tomato-dataset), [Fruit Ripeness](https://www.kaggle.com/datasets/asadullahprl/fruits-ripeness-classification-dataset) và [Fruits and Vegetables](https://www.kaggle.com/datasets/rewa77/dataset-for-vegatables). Kiểm tra nhãn từng thư mục trước khi gom ảnh.
-
-```powershell
-python tomato.py --train data
-python tomato.py --image "anh_moi.jpg"
-python tomato.py --camera 0
-```
-
-Thay anh_moi.jpg bằng đường dẫn ảnh của bạn. Nhấn Q hoặc Esc để đóng webcam. Huấn luyện tạo models/tomato.joblib. Chỉ nạp mô hình từ nguồn tin cậy.
 
 ## Cách hoạt động
 
