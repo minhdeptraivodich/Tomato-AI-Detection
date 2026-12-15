@@ -33,7 +33,7 @@ Thay anh_moi.jpg bằng đường dẫn ảnh của bạn. Nhấn Q hoặc Esc �
 
 Chương trình chia dữ liệu theo tỷ lệ 80/20 có phân tầng, dùng chung tập kiểm thử cho hai bước. GridSearchCV chọn kernel Linear hoặc RBF trên tập huấn luyện. Lưới bao gồm các cặp C và gamma trong báo cáo (1 và 0,01 cho tầng đầu, 10 và 0,002 cho tầng sau). Kích thước ô HOG, histogram 32 khoảng mỗi kênh, seed và phạm vi tìm kiếm là lựa chọn của bản dựng lại.
 
-## Kết quả từ báo cáo gốc, trang PDF 15–21
+## Kết quả 
 
 Tầng nhận diện đạt 94,12% accuracy và recall riêng lớp cà chua đạt 71%. Tầng phân loại độ chín đạt 98,10% accuracy. Hệ thống tích hợp đạt 94,12% với khoảng 1 giây/ảnh. Các ảnh dưới đây được trích từ báo cáo.
 
