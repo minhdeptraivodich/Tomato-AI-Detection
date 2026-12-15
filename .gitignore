@@ -1,6 +1,10 @@
-data/
-models/
+data/*
+!data/chin/
+!data/chua_chin/
+!data/not_tomato/
+models/*
 *.joblib
+!models/tomato.joblib
 __pycache__/
 .venv/
 *.zip
